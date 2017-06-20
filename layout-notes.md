@@ -40,7 +40,6 @@
     * Stress majorization
     * Spectral
     * Circular/Shell
-    *
 * Force:
   - spring:
     * in XSLT: http://graphml.graphdrawing.org/download.html
@@ -53,6 +52,7 @@
       * Shell (Multi Circular)
       * Periodic
       * Semi-circular (e.g. spiral)
+    - Hive
   - Hierarchical:
     - tree
     - new from tree algorithm
@@ -73,5 +73,3 @@
 Check the [CRI file] of ccNetViz.
 
 [CRI file]: https://github.com/ttm/ccNetViz/blob/master/src/cri/layouts.cri
-
-
