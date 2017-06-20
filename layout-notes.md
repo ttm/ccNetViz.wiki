@@ -1,8 +1,9 @@
-Software and other source of layout algorithms:
+### Software and other source of layout algorithms:
 * Cytoscape:
-  - the only one that has a hierarchical layout for non-tree graphs: https://github.com/cytoscape/cytoscape-impl/blob/develop/layout-cytoscape-impl/src/main/java/csapps/layout/algorithms/hierarchicalLayout/HierarchicalLayoutAlgorithmTask.java
+  - hierarchical layout for non-tree graphs: https://github.com/cytoscape/cytoscape-impl/blob/develop/layout-cytoscape-impl/src/main/java/csapps/layout/algorithms/hierarchicalLayout/HierarchicalLayoutAlgorithmTask.java
   - https://github.com/cytoscape/cytoscape
 * Cytoscape.js
+  - hierarchical layout for non-tree graphs: https://github.com/cytoscape/cytoscape.js/blob/master/src/extensions/layout/breadthfirst.js
   - has spring layout
   - grid
   - circular
@@ -18,7 +19,7 @@ Software and other source of layout algorithms:
 * IGraph
 * Pajek
 * R C++ Java
-- JGraph: https://github.com/jgraph/jgraphx
+  - JGraph: https://github.com/jgraph/jgraphx
 * Articles
 * GraphDrawing.org: http://graphdrawing.org/index.html
   - anual symposia
@@ -29,7 +30,7 @@ Software and other source of layout algorithms:
   - did not find source code (I think there isn't any).
 
 
-Algorithms:
+### Algorithms:
 * in Julia: https://github.com/JuliaGraphs/NetworkLayout.jl
   - Has an optimized walker algorithm for trees
   - Algs:
