@@ -100,13 +100,13 @@ Might be studied in depth in near future.
 
 [7]: https://github.com/cytoscape/cytoscape-impl/blob/develop/layout-cytoscape-impl/src/main/java/csapps/layout/algorithms/hierarchicalLayout/HierarchicalLayoutAlgorithmTask.java
 
-### Implementation in yFiles [4]
+### implementation in yFiles [4]
 Has many more options than what is implemented in Cytoscape.
 Is not open source AFAIK.
 
 [4]: http://docs.yworks.com/yfiles/doc/developers-guide/incremental_hierarchical_layouter.html
 
-### Implementation milestones
+### implementation milestones
 * General implementation for trees (done, needs debugging).
 * General implementation for undirected graphs (roots are the most connected nodes, layers are successive neighbors).
 * General implementation for Digraphs (assumes roots as nodes without incoming edges and theirs existence).
