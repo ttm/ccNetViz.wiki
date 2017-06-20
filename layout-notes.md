@@ -68,5 +68,10 @@
 * Polar (nodeXL): http://www.connectedaction.net/how-to-plot-a-network-in-a-polar-layout-using-nodexl/
 * Group in a box (nodeXL): http://www.connectedaction.net/group-in-a-box-a-new-layout-option-in-nodexl-v-164/
 
+### Other notes
+
+Check the [CRI file] of ccNetViz.
+
+[CRI file]: https://github.com/ttm/ccNetViz/blob/master/src/cri/layouts.cri
 
 
