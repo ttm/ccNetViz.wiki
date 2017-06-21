@@ -86,6 +86,5 @@ Example database of networks:
   - https://snap.stanford.edu/data
   - http://konect.uni-koblenz.de/
   - http://www-personal.umich.edu/~mejn/netdata/
-  - 
 
 
