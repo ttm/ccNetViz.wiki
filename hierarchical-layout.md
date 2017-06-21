@@ -16,7 +16,7 @@ For general graphs (including non-trees, undirected graphs and
 directed graphs that allows bidirectional edges), the hierarchy
 criterion (or criteria) is not obvious and there does not seem to be
 a standard hierarchical layout.
-We next can subdivide this problem for specific graphs.
+We next subdivide this problem for specific graphs.
 
 
 #### digraphs with edges in only one direction
@@ -26,6 +26,7 @@ In this case, the problem can be stated as:
     1. they can be nodes without incoming edges (no parents), they should allow the discovery of all other nodes or
     2. nodes with greatest degree or out-degree or another (e.g. centrality) measure or
     3. nodes are defined by user as the roots.
+
 In the last two cases, not all nodes might be discovered by following links from roots, which
 might: 1) yield incomplete representations of graphs or 2) require adding of parents to nodes after
 following links from roots on.
@@ -58,7 +59,7 @@ Additional criteria for deriving hierarchical layouts might be:
 ##### ideas for new hierarchical layouts
 We might obtain meaningful hierarchical layouts in many ways.
 One of them is inspired by n-ary trees:
-* Choose a root of n roots by selection of the n vertices with greatest values in a measure (e.g. degree)
+* Choose a root of n roots by selection of the n vertices with greatest values in a measure (e.g. degree).
 * Each node has n children which are the n neighbors which were not visited yet with the greatest measure value.
 * After the recursion has exhausted the nodes, check for unvisited nodes and attach them as children to highest layer possible.
 
@@ -69,7 +70,7 @@ These ideas were not found in the literature and might be good contributions for
 In Cytoscape there is a hierarchical layout that is compliant with the discussion above.
 
 #### Cytoscape.js' breadth-first algorithm [1]
-Their implementation is not trivial, and should be ported to our layouts
+Their implementation is not trivial and should be ported to our layouts
 as a way to achieve both greater simplicity and compliance with ccNetViz.
 Also, because cytoscape uses elaborated data structures (and functions) that are suitable
 for analyzing graphs more deeply than just with layouts, our simplified
@@ -79,7 +80,7 @@ In understanding the code, I have the following notes and questions:
 * 'eles' seems to be computed in [6].
 * nodes = eles.nodes().not( ":parent" ) in line 35 is also not trivial since the usage in code makes clear that these nodes are not the roots or nodes without parents. Maybe take a careful look at the collection/ directory.
 * The roots can be defined (lines 42-90 of [1]):
-  - by users;
+  - by the user;
   - by nodes.roots() if graph is directed.
   Seems to handle only cases where there are nodes with in-degree = 0 (Line 147 of [6]);
   - by the greatest degree nodes (in each connected? component) if graph is undirected.
@@ -87,7 +88,7 @@ In understanding the code, I have the following notes and questions:
 * Nodes not found in the BFS are assigned the depth of any random neighbor (this can be enhanced by us).
 * Seems clumsy by reassigning depths to nodes (this does not seem necessary if algorithm is well written).
 * Sorts nodes in a layer by their connectivity to the above layer (this is just one of the possibilities).
-* Can display each layer both in in successive lines or concentric circles.
+* Can display each layer both in successive lines or concentric circles.
 
 [1]: https://github.com/cytoscape/cytoscape.js/blob/master/src/extensions/layout/breadthfirst.js
 [3]: https://github.com/cytoscape/cytoscape.js/blob/master/src/utils/index.js
