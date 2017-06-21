@@ -18,6 +18,7 @@
 * NetworkX native, AGraph, Graphviz
 * IGraph
 * Pajek
+* Tom Sawyer: https://tomsawyer.com/products/layout/
 * R C++ Java
   - JGraph: https://github.com/jgraph/jgraphx
 * Articles
