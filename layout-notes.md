@@ -13,6 +13,7 @@
 * Viz.js
 * D3.js
 * Three.js
+* Sigma.js: https://github.com/jacomyal/sigma.js/
 * Graphviz
 * Graph-tool
 * NetworkX native, AGraph, Graphviz
@@ -22,6 +23,7 @@
 * R C++ Java
   - JGraph: https://github.com/jgraph/jgraphx
 * Articles
+  - Graph layout algorithms and libraries: Overview and improvement: http://www.kroki-mde.net/wp-content/uploads/2014/12/VadernaICIST.pdf
 * GraphDrawing.org: http://graphdrawing.org/index.html
   - anual symposia
   - electronic archive by topics
@@ -69,8 +71,17 @@
 * Polar (nodeXL): http://www.connectedaction.net/how-to-plot-a-network-in-a-polar-layout-using-nodexl/
 * Group in a box (nodeXL): http://www.connectedaction.net/group-in-a-box-a-new-layout-option-in-nodexl-v-164/
 
-### Other notes
+### other notes
 
 Check the [CRI file] of ccNetViz.
 
 [CRI file]: https://github.com/ttm/ccNetViz/blob/master/src/cri/layouts.cri
+
+#### ideas
+* Make a command line tool which recieves a graph as input and opens the graph in the browser.
+Maybe make an Ubuntu package.
+* ccNetViz only accepts json. It might be easier to write a translation of other graph formats into
+the accepted json than to translate graphs of interest by hand before loading.
+Example database of networks: https://snap.stanford.edu/data
+
+
