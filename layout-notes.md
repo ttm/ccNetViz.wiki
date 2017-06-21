@@ -82,6 +82,10 @@ Check the [CRI file] of ccNetViz.
 Maybe make an Ubuntu package.
 * ccNetViz only accepts json. It might be easier to write a translation of other graph formats into
 the accepted json than to translate graphs of interest by hand before loading.
-Example database of networks: https://snap.stanford.edu/data
+Example database of networks:
+  - https://snap.stanford.edu/data
+  - http://konect.uni-koblenz.de/
+  - http://www-personal.umich.edu/~mejn/netdata/
+  - 
 
 
