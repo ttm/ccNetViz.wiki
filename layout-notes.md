@@ -24,6 +24,8 @@
   - JGraph: https://github.com/jgraph/jgraphx
 * Articles
   - Graph layout algorithms and libraries: Overview and improvement: http://www.kroki-mde.net/wp-content/uploads/2014/12/VadernaICIST.pdf
+  - Spectrum-based networks visualization for topology analysis: http://sci-hub.io/10.1109/mcg.2012.89
+  - Spectral methods for analyzing and visualizing networks: an introduction: http://www.sfu.ca/personal/archives/richards/Pages/NAS.AJS-WDR.pdf
 * GraphDrawing.org: http://graphdrawing.org/index.html
   - anual symposia
   - electronic archive by topics
@@ -76,6 +78,14 @@
 Check the [CRI file] of ccNetViz.
 
 [CRI file]: https://github.com/ttm/ccNetViz/blob/master/src/cri/layouts.cri
+
+##### JS laibraries for numerical computing
+* stdlib: https://github.com/stdlib-js/stdlib
+* numjs: https://github.com/nicolaspanel/numjs
+* furious.js: https://github.com/amd/furious.js/
+* https://www.npmjs.com/browse/keyword/numpy
+* https://github.com/fernandezajp/PyExtJS
+* https://github.com/toji/gl-matrix
 
 #### ideas
 * Make a command line tool which recieves a graph as input and opens the graph in the browser.
