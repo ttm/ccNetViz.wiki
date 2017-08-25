@@ -1,7 +1,10 @@
 ### General description
 Within this GSoC project, we implemented a number of graph layout algorithms
-within ccNetViz and performed some tweaks to ccNetViz that concerned the layouts.
+for ccNetViz and performed some tweaks to ccNetViz that concerned the layouts.
 
+These implementations are all in the repositories:
+* https://github.com/HelikarLab/ccNetViz (MAIN, ORIGINAL)
+* https://github.com/ttm/ccNetViz/ (FORK)
 
 #### Files added or modified
 These added files are all in src/layout/
