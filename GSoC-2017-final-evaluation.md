@@ -52,10 +52,27 @@ Resolved/Closed:
 * Circular layout issue: http://helikarlab.org/redmine/issues/1894
 
 Worked on:
+* Enhance generation of eigenVectors performance: http://helikarlab.org/redmine/issues/1872
 
+Being worked on:
+* make tables to compare ccNetViz to JS alternatives (benchmarks) Added: http://helikarlab.org/redmine/issues/1884
+* Understand if and why ccNetViz takes so long to render: http://helikarlab.org/redmine/issues/1858
 
 Pending:
-
+* final documentation and examples: http://helikarlab.org/redmine/issues/1886
 
 #### Work to be done (next steps)
 * Elaborate on the hive plots. This might be done e.g. by further visiting the literature.
+* The pending issue above: make a nice final documentation.
+* The "worked on" issue above: the eigendecomposition is far from what we achieve in Python and that would get us satisfied.
+* Understand if and how we should collaborate further: me, Ales, Tomas within ccNetViz and Helikar Lab/UNL.
+
+#### Prediction on the nearest next steps
+I should work on the pending issue and finish it ASAP.
+Then, IMHO the final documentation is the most urgent issue.
+I think that I might be of some help in reporting this endeavor
+to the academic community with Thomas and Ales.
+Anyway, I have some knowledge e.g. in complex networks, text mining,
+audiovisual synthesis and processing, pattern recognition, scientific programming,
+and these might be of some use in better collaborating with them,
+if we all understand that it is a good idea.
