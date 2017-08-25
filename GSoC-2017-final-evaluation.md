@@ -76,3 +76,7 @@ Anyway, I have some knowledge e.g. in complex networks, text mining,
 audiovisual synthesis and processing, pattern recognition, scientific programming,
 and these might be of some use in better collaborating with them,
 if we all understand that it is a good idea.
+
+
+#### CON TA CT
+* renato (DOT) fabbri [{AT}] gmail %DOT% com
