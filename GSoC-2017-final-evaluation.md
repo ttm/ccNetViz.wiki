@@ -80,6 +80,10 @@ audiovisual synthesis and processing, pattern recognition, scientific programmin
 and these might be of some use in better collaborating with them,
 if we all understand that it is a good idea.
 
+Anyway, I hope to be able to help beyond GSoC deadline
+because I think that it is useful for everyone that these
+open technologies have a good documentation, which includes
+good description of the algorithms and example usages (HTML+JS files in our case).
 
 #### CON TA CT
 * renato (DOT) fabbri [{AT}] gmail %DOT% com
