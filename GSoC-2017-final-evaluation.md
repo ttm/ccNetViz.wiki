@@ -85,5 +85,15 @@ because I think that it is useful for everyone that these
 open technologies have a good documentation, which includes
 good description of the algorithms and example usages (HTML+JS files in our case).
 
+###### Benchmark tables
+
+The scripts needed for a comparative synthesis
+are in: https://github.com/ttm/networkTests/
+
+The table is not yet finished, but we can assume from the
+data already inserted, that ccNetViz has the greatest set of layouts
+and that it should be faster that the other solutions of network drawing on a web browser (in ES6)
+for large enough networks.
+
 #### CON TA CT
 * renato (DOT) fabbri [{AT}] gmail %DOT% com
